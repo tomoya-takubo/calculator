@@ -8,6 +8,7 @@ export const useCalculator = (): CalculatorState & CalculatorActions => {
   const [display, setDisplay] = useState<string>('0');
   const [previousValue, setPreviousValue] = useState<string>('');
   const [operator, setOperator] = useState<Operation>(null);
+  // 「次に数字が入力されたとき、現在の表示をクリアして新しい数字から始めるかどうか」を制御する状態管理フラグ
   const [waitingForNewValue, setWaitingForNewValue] = useState<boolean>(false);
 
   const inputNumber = (num: number): void => {
